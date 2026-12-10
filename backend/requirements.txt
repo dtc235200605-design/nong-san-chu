@@ -1,0 +1,10 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+SQLAlchemy>=2.0,<2.1
+PyMySQL[rsa]>=1.1,<2
+python-dotenv>=1.0,<2
+PyJWT>=2.10,<3
+qrcode>=8,<9
+scikit-learn>=1.7,<1.10
+pyvi>=0.1.1,<0.2
+httpx>=0.28,<1

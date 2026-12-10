@@ -1,0 +1,25 @@
+{
+  "name": "chufarm-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev": "node --watch src/index.mjs",
+    "start": "node src/index.mjs",
+    "test": "node --test",
+    "db:init": "node src/maintenance.mjs init",
+    "db:seed": "node src/maintenance.mjs seed",
+    "db:admin": "node src/maintenance.mjs admin"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.0",
+    "qrcode": "^1.5.4"
+  }
+}
